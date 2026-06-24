@@ -24,5 +24,15 @@
 
 ---
 
+<img width="1286" height="726" alt="airbnb 1" src="https://github.com/user-attachments/assets/6288696e-464d-4b99-a800-548eb809ebe0" />
+
+<img width="1288" height="728" alt="airbnb 2" src="https://github.com/user-attachments/assets/89ffcabe-449d-480d-96dd-ffc026c20a1d" />
+
+<img width="1288" height="724" alt="Airbnb 3" src="https://github.com/user-attachments/assets/bd1768e6-8427-4728-9716-d1dc80db9285" />
+
+<img width="1286" height="724" alt="airbnb 4" src="https://github.com/user-attachments/assets/76615041-ffea-4898-9516-b342eb465a85" />
+
+
+---
 ### 🛠️ Tech Stack Used For This Analysis
 `Python 3` | `Pandas` | `NumPy` | `Matplotlib` | `Seaborn` | `Geopandas`
