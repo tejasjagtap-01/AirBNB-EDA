@@ -1,4 +1,4 @@
-<img width="3500" height="1800" alt="Airbnb Image" src="https://github.com/user-attachments/assets/42f22766-9704-4152-8147-21b6c745577c" />
+<img width="1286" height="726" alt="airbnb 1" src="https://github.com/user-attachments/assets/98bc6321-c138-4d23-8e05-04ffb3848f5c" />
 
 --- 
 
