@@ -1,4 +1,5 @@
-<img width="1286" height="726" alt="airbnb 1" src="https://github.com/user-attachments/assets/98bc6321-c138-4d23-8e05-04ffb3848f5c" />
+<img width="1452" height="722" alt="Recording 2026-12-13 065308" src="https://github.com/user-attachments/assets/beb2e1a2-5fd3-491d-9f7e-f0b4a86d66aa" />
+
 
 --- 
 
