@@ -27,6 +27,9 @@
 
 <img width="1452" height="720" alt="3" src="https://github.com/user-attachments/assets/b900b48b-b812-4583-b5cc-92756416fcac" />
 
+---
+
+<img width="1452" height="722" alt="2" src="https://github.com/user-attachments/assets/d13379fe-fc8d-4641-bba2-1d64b1298b0d" />
 
 ---
 ### 🛠️ Tech Stack Used For This Analysis
