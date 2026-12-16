@@ -35,6 +35,9 @@
 
 ---
 
+## 📊 Power BI Report GIF
+---
+
 <img width="1452" height="720" alt="3" src="https://github.com/user-attachments/assets/b900b48b-b812-4583-b5cc-92756416fcac" />
 
 ---
