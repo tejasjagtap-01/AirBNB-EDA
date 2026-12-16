@@ -1,3 +1,6 @@
+
+---
+
 ## Quick Overview
 
 1. **Why It Was Required (Business Problem):** Following NYC's strict Local Law 18 regulations, short-term rental hosts and real estate investors faced saturated Manhattan inventory and shifting unit-type economics, requiring data-backed guidance on property layout ROI, neighborhood expansion, and guest rating drivers.
@@ -7,10 +10,6 @@
 3. **What It Found (Key Analytical Insights):** 2-bedroom units earn a 35% price premium over 1-bedrooms in Manhattan versus only 12% in Queens. Underserved Brooklyn corridors offer high prices and top review velocity with low competition; room privacy drives 2x higher rating impact than extra beds; and 15% of commercial mega-hosts control over 40% of inventory.
 
 4. **Business Benefits of the Data (Impact):** Directs investor capital away from saturated Manhattan blocks into high-yield Brooklyn corridors, prioritizes privacy upgrades over extra bedding for 5-star algorithm ranking, and identifies B2B mega-host segments for property-tech outreach.
-
----
-<img width="1452" height="722" alt="Recording 2026-12-13 065308" src="https://github.com/user-attachments/assets/beb2e1a2-5fd3-491d-9f7e-f0b4a86d66aa" />
-
 
 --- 
 
