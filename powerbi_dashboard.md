@@ -17,3 +17,8 @@ https://github.com/user-attachments/assets/a81ed2cd-8f50-49be-87f4-e1fd572d2cd5
 
 ---
 
+* **Hotel Room Filter :** Isolates 112 hotel room listings commanding the highest ADR ($415.05), an 80.36% compliance/exempt rate, and a shorter 8.78-day average minimum stay, led by Manhattan ($442.33).
+
+<img width="1598" height="787" alt="AirBNB_PowerBI_Image2" src="https://github.com/user-attachments/assets/c2c7226e-a4e7-4e58-8bad-af25ea37932f" />
+
+---
