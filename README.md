@@ -48,6 +48,8 @@ bitcoin-market-analytics/
 └── README.md              # Project documentation & key findings
 ```
 
+**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /powerbi_dashboard for local exploration.**
+
 ---
 
 ## 📊 Power BI Report GIF
