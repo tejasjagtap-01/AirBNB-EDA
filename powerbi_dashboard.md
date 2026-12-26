@@ -29,3 +29,7 @@ https://github.com/user-attachments/assets/a81ed2cd-8f50-49be-87f4-e1fd572d2cd5
 
 ---
 
+* **Cross-Filtered Subset View :** Demonstrates interactive filtering on the market overview (15.733K listings, $179.03 ADR, 15.78% compliance/exempt, 27.26-day minimum stay), highlighting shifts in room-type composition and license compliance across boroughs.
+
+
+<img width="1590" height="776" alt="AirBNB_PowerBI_Image4" src="https://github.com/user-attachments/assets/188ed01f-4e24-4c72-af05-d94a74b5f18b" />
