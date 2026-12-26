@@ -39,6 +39,17 @@ https://github.com/user-attachments/assets/c058dee8-4a2e-4107-b243-c74c43cb38b7
 
 ---
 
+## Repository Structure
+
+```text
+bitcoin-market-analytics/
+├── AirBNB.ipynb/          # Jupyter Notebook & exploratory visualizations
+├── powerbi_dashboard/     # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
+└── README.md              # Project documentation & key findings
+```
+
+---
+
 ## 📊 Power BI Report GIF
 ---
 
