@@ -22,3 +22,10 @@ https://github.com/user-attachments/assets/a81ed2cd-8f50-49be-87f4-e1fd572d2cd5
 <img width="1598" height="787" alt="AirBNB_PowerBI_Image2" src="https://github.com/user-attachments/assets/c2c7226e-a4e7-4e58-8bad-af25ea37932f" />
 
 ---
+
+* **Shared Room Filter :** Filters down to 293 shared room listings with the lowest ADR ($156.29), 13.31% compliance/exempt rate, and a 26.70-day average minimum stay, where 86.69% of listings show no license.
+
+<img width="1605" height="793" alt="AirBNB_PowerBI_Image3" src="https://github.com/user-attachments/assets/f802cdee-d735-4f42-9a91-7282831dfd7d" />
+
+---
+
