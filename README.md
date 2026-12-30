@@ -1,7 +1,15 @@
-
-
 https://github.com/user-attachments/assets/c058dee8-4a2e-4107-b243-c74c43cb38b7
 
+---
+
+## Repository Structure
+
+```text
+bitcoin-market-analytics/
+├── AirBNB.ipynb/          # Jupyter Notebook & exploratory visualizations
+├── powerbi_dashboard/     # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
+└── README.md              # Project documentation & key findings
+```
 
 ---
 
@@ -38,15 +46,6 @@ https://github.com/user-attachments/assets/c058dee8-4a2e-4107-b243-c74c43cb38b7
 * **Strategic Recommendation:** Platforms or new property management tech firms looking to enter the NYC market should target B2B marketing strategies toward these mega-hosts rather than casual, single-listing users.
 
 ---
-
-## Repository Structure
-
-```text
-bitcoin-market-analytics/
-├── AirBNB.ipynb/          # Jupyter Notebook & exploratory visualizations
-├── powerbi_dashboard/     # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
-└── README.md              # Project documentation & key findings
-```
 
 **Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /powerbi_dashboard for local exploration.**
 
